@@ -17,9 +17,7 @@ Este repositório contém códigos e exemplos práticos para integrar a linguage
 
 - **Python 3.x**
 - **SQL / Relational Databases** (PostgreSQL, MySQL, SQLite ou SQL Server)
-- **Bibliotecas Python:** `psycopg2` / `pymysql` / `sqlite3` / `sqlalchemy` / `pandas` *(ajuste de acordo com as bibliotecas que usou)*
-
----
+- **Bibliotecas Python:** `psycopg2` / `pymysql` / `sqlite3` / `sqlalchemy` / `pandas`
 
 ## 🚀 Como Executar o Projeto
 
